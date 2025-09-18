@@ -1,0 +1,12 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: seed-job
+spec:
+  template:
+    spec:
+      containers:
+      - name: seed
+        image: backend:latest
+        command: ["python", "-m", "generator.seeder"]
+      restartPolicy: Never

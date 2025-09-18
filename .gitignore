@@ -1,0 +1,40 @@
+# Secrets and env
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.python-version
+venv/
+venv/
+env/
+ENV/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Editors / IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test / coverage
+.pytest_cache/
+.coverage
+
+# Archives
+*.zip

@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+faker
+pandas
+numpy
+psycopg2-binary
